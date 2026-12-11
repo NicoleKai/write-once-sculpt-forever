@@ -1,14 +1,14 @@
 # Write Once, Sculpt Forever: A Riemannian-Optical Architecture for Uploaded Biogenic Intelligence
 
-**Extended Mathematical Monograph & Defensive Prior-Art Preprint**  
+**Extended Mathematical Monograph & Defensive Prior-Art Preprint (`v2.0.1`)**  
 **Author:** Nikoru · **Date:** December 11, 2026 · **License:** CC BY 4.0 + Irrevocable Defensive Prior-Art Dedication (`35 U.S.C. § 102(a)(1)` / `EPC Art. 54(2)`)
 
 | Artifact | Format | Purpose |
 | :--- | :--- | :--- |
-| **[`Write-Once-Sculpt-Forever-Extended-Edition.pdf`](./Write-Once-Sculpt-Forever-Extended-Edition.pdf)** | **34-Page Archival PDF (Root)** | Typeset monograph (Equations 1–33, Tables 1–15, Figures 1–5, 57 Sources) |
+| **[`Write-Once-Sculpt-Forever-Extended-Edition.pdf`](./Write-Once-Sculpt-Forever-Extended-Edition.pdf)** | **35-Page Archival PDF (Root)** | Typeset monograph (`v2.0.1`; Equations 1–33, Tables 1–15, Figures 1–5, 57 Sources) |
 | **[`MANUSCRIPT.md`](./MANUSCRIPT.md)** | **GitHub-Native LaTeX Markdown** | Full unabridged text rendered inline on GitHub with MathJax equations & SVG figures |
 | **[`PRIOR_ART_DEDICATION.md`](./PRIOR_ART_DEDICATION.md)** | **Statutory Prior-Art Index (`D1–D12`)** | Enabling patent-barring technical disclosure under USPTO / EPO / JPO / WIPO standards |
-| **[`src/manuscript.html`](./src/manuscript.html)** | **Self-Contained HTML5 + MathML** | Zero-dependency print master (rebuilds the exact 34-page PDF via `./src/build-pdf.sh`) |
+| **[`src/manuscript.html`](./src/manuscript.html)** | **Self-Contained HTML5 + MathML** | Zero-dependency print master (rebuilds the exact 35-page PDF via `./src/build-pdf.sh`) |
 | **[`src/SHA256SUMS`](./src/SHA256SUMS)** | **Cryptographic Digest Ledger** | Verifiable SHA-256 checksums anchoring exact publication contents |
 
 ---
@@ -21,7 +21,7 @@ $$
 x_{t+1} = \sigma\big(O \, P_n \cdots P_1 \, D \, T \, x_t + u_t\big)
 $$
 
-where **$T$** is the shared Species Template (compiled once and replicated optically), **$D$** is the `0.8–3.2 TB` personal differential occupying **1–2 skull-sized (`120 mm`) glass platters**, **$P_1 \dots P_n$** are append-only consolidated plates burned across lived digital time, **$O$** is the Strang Pass-2 hippocampal modulator holding live plasticity inside the multi-layer Causal-Jacobian nullspace $\ker(J_\ell^\top U_{\text{sacred}})$, **$\sigma$** is the hybrid square-law / $\chi^{(2)}$ Hermite nonlinearity stage, and **$u_t$** is ascending sensory and interoceptive input.
+where **$T$** is the shared Species Template (compiled once and replicated optically), **$D$** is the `0.8–3.2 TB` personal differential occupying **1–2 personal backup/differential platters** (pre-composed with $T$ onto **4–10 thin `120 mm` skull-sized operator wafers** onboard, ~1 cm stack height), **$P_1 \dots P_n$** are append-only consolidated plates burned across lived digital time, **$O$** is the Strang Pass-2 hippocampal modulator holding live plasticity inside the multi-layer Causal-Jacobian nullspace $\ker(J_\ell^\top U_{\text{sacred}})$, **$\sigma$** is the hybrid square-law / $\chi^{(2)}$ Hermite nonlinearity stage, and **$u_t$** is ascending sensory and interoceptive input.
 
 ![Figure 1 · Architecture: 10 organs, closed-loop optical runtime, and minimax consolidation](./src/figures/fig1-architecture.svg)
 
@@ -32,13 +32,13 @@ where **$T$** is the shared Species Template (compiled once and replicated optic
 1. **The Synaptic-Variation Paradox (`88 TB` Anatomy $\to$ `0.8–3.2 TB` Functional Person, §2):**  
    Even genetically identical organisms vary across 40–50% of individual synapses. Direct geometric cartography proves that raw synaptic matrices carry massive developmental/stochastic **"weight fossils"** (`Spherical TwoNN ID ≈ 56–125`) lying inside the nullspace of the **Biophysical Parameter Stiffness Tensor** $\mathcal{F}_{\theta_\ell}$, whereas live behavioral trajectories flow through low-dimensional **"functional riverbeds"** (`ID ≈ 10.2–14.08`). Pricing divergence against $T$ under the **Downstream Causal-Fisher Pullback Metric** $G_\ell = \mathbb{E}[J_{\ell \to L}^\top H_{\text{KL}} J_{\ell \to L}]$ strips 96–99% of dead anatomical residue while respecting per-cell **Jensen's Commissioning Law** ($\mathbb{E}[g(\Delta V_i)] > g(\mathbb{E}[\Delta V_i])$).
 2. **The Intrinsic ($d \approx 14.08$) vs. Ambient Embedding ($k_{90} \approx 1{,}078$) Paradox (§3):**  
-   Clamping a curved $d = 14.08$ manifold into a single flat $k \le 28$ linear box destroys ~67% of circuit output variance. Compiling cognitive state space via **Coifman–Lafon ($\alpha = 1$) density-debiased Laplace–Beltrami harmonics** and **Rissanen Grassmannian MDL** yields a **multi-sheet B-Rep complex** with sharp **$54.0^\circ\text{–}84.4^\circ$ $G^0$ ontological creases**, while **divisive-gauge Whitened Orthogonal Procrustes** ($W_{T \to \text{ind}} = C_{\text{ind}}^{1/2} R_{\text{person}} C_T^{-1/2}$) makes $R_{\text{person}} \in O(d)$ **strictly unitary**—compiling into **one lossless MPLC phase cascade ($0\text{ dB}$ singular-value loss)**.
+   Clamping a curved $d = 14.08$ manifold into a single flat $k \le 28$ linear box destroys ~67% of circuit output variance. Compiling cognitive state space via **Coifman–Lafon ($\alpha = 1$) density-debiased Laplace–Beltrami harmonics** and **Rissanen Grassmannian MDL** yields a **multi-sheet B-Rep complex** with sharp **$54.0^\circ\text{–}84.4^\circ$ $G^0$ ontological creases**, while **divisive-gauge Whitened Orthogonal Procrustes** ($W_{T \to \text{ind}} = C_{\text{ind}}^{1/2} R_{\text{person}} C_T^{-1/2}$) absorbs $C_T^{-1/2}$ into the template gauge and personal variance scales into $\sigma_{\text{He}}$ laser re-emission gains so dense cross-mode mixing $R_{\text{person}} \in O(d)$ is **strictly unitary**—compiling into **one lossless passive MPLC phase cascade ($0\text{ dB}$ singular-value loss)**.
 3. **The Optoelectronic Bandwidth & Discretization-Staircasing Walls (§4):**  
-   Scalar bit-quantization preserves 0th-order position (`R² = +0.99`) while injecting Dirac-comb impulse blowup into 1st-order tangents (`R² = −60.7`) and 2nd-order curvature (`R² = −5.8×10⁷`). Expanding neural gates in **$L^2(\mathbb{P})$ probabilists' Hermite chaos** bypasses the $|z| = \pi$ complex gate poles globally (`99.16%` deg-3, `99.93%` deg-5), purging **43.4% exact skew-symmetric quadratic waste ($A_2 \equiv 0$)**, evaluating $He_2(z)$ natively via optical square-law / $\chi^{(2)}$ mixing (`4×–8×` fewer O-E-O crossings) paired with a **`968.8 KiB` speculative Micro-ODE scout**, and streaming nested $C^\infty$ **Cognitive Nanite** apertures (`LOD 3 ⊂ 2 ⊂ 1 ⊂ 0`) driven by a `0.23 Mbit` quadratic Causal-Fisher sensor ($16\times$ fewer bits than `Q2`; $28\times$ fewer than `Q1`).
+   Per-step digital state/ADC quantization preserves 0th-order position (`R² = +0.99`) while injecting Dirac-comb impulse blowup into 1st-order tangents (`R² = −60.7`) and 2nd-order curvature (`R² = −5.8×10⁷`). Expanding neural gates in **$L^2(\mathbb{P})$ probabilists' Hermite chaos** bypasses the $|z| = \pi$ complex gate poles globally (`99.16%` deg-3, `99.93%` deg-5), purging **43.4% exact skew-symmetric cross-gate quadratic waste ($A_2 \equiv 0$)**, evaluating $He_2(z)$ natively via optical square-law / $\chi^{(2)}$ mixing (`4×–8×` fewer O-E-O crossings) paired with a **`968.8 KiB` speculative Micro-ODE scout**, and streaming nested $C^\infty$ **Cognitive Nanite** mode bands (`LOD 3 ⊂ 2 ⊂ 1 ⊂ 0`, steered by a `0.23 Mbit` quadratic Causal-Fisher sensor) whose smooth `LOD 2` and `LOD 3` apertures outperform discrete `Q2` and `Q1` baselines using **$16\times$ and $28\times$ fewer bits**, respectively.
 4. **The Closed-Loop Recurrence Pathology (§5):**  
-   Discrete Exterior Calculus (DEC) Helmholtz–Hodge decomposition shows multi-step reasoning splits into **36.3% conservative potential ascent** ($-\nabla_G V$) and **63.7% path-dependent holonomy** ($\omega_{\text{curl}}$). A sheet-scaled **Digital Thalamus** $R^*(S,\ell)$ paired with the **Three-Term Arnold–Beltrami Variational Helicity Meta-Loss** ($\mathcal{H} = \int \omega \wedge d\omega > 0$) extinguishes planar `ΔV = 0` self-doubt micro-eddies in favor of advancing 3D corkscrew deliberation annealed by contractive Banach Coda stages ($\kappa < 1$).
+   Discrete Exterior Calculus (DEC) Helmholtz–Hodge decomposition shows multi-step reasoning splits into **36.3% conservative potential ascent** ($-\nabla_G V$) and **63.7% path-dependent solenoidal circulation** ($\omega_{\text{curl}}$, paired with non-Abelian $O(d_c)$ tangent-frame holonomy across $G^0$ creases). A sheet-scaled **Digital Thalamus** $R^*(S,\ell)$ paired with the **Three-Term Arnold–Beltrami Variational Helicity Meta-Loss** ($\mathcal{H}_{E_3} = \int_{\mathcal{K}^{(3)}} \omega|_{E_3} \wedge d(\omega|_{E_3}) > 0$ on the local 3D deliberative subbundle $E_3$) extinguishes planar `ΔV = 0` self-doubt micro-eddies in favor of advancing 3D corkscrew deliberation annealed by contractive Banach Coda stages ($\kappa < 1$).
 5. **Catastrophic Forgetting, Drift, & Unbroken Continuity Across Wetware-to-Glass Migration (§6–§9):**  
-   Two-pass Strang splitting inside $\ker(J_\ell^\top U_{\text{sacred}})$ achieves **`0.0000` nats KL** on bypassed sheets (`0.88×` net thought latency), **Chebyshev $L_\infty$ minimax cones + Cholesky–Babai nearest-plane voxel feedback** protect every individual cherished memory across plate squashes, **five quantitative $J$-space gates** prevent rank-1 persona caricature collapse ($d_{\text{eff}}$), and **four-month *in-vivo* Ship-of-Theseus microrobotic migration** (`FPO ≥ 99.9%`, `EBO < BAC 0.04%`, Causal-Fisher $\sigma_{\text{ac}} \to 0$, and the **Two-Node $6\sigma$ Distal-AIS Servo Law** across 321/321 human cortical spiny cells) crosses from wetware to onboard `120 mm` glass with **strictly less continuity loss than one ordinary night of biological `N3` sleep**.
+   Two-pass Strang splitting inside $\ker(J_\ell^\top U_{\text{sacred}})$ achieves **`0.0000` nats KL** on bypassed sheets (`0.88×` net thought latency), **Chebyshev $L_\infty$ minimax cones + Cholesky–Babai nearest-plane voxel feedback** protect every individual cherished memory across plate squashes, **five quantitative $J$-space gates** prevent rank-1 persona caricature collapse ($d_{\text{eff}}$), and **four-month *in-vivo* Ship-of-Theseus microrobotic migration** across the `~1.7 × 10¹⁰` cortico-subcortical neurons + parallel/bridged cerebellum (`FPO ≥ 99.9%`, `EBO < BAC 0.04%`, `G8` commissioning relay + 1–4 Tbps WDM optical-fiber or *in-situ* CMOS spike trunk, Causal-Fisher $\sigma_{\text{ac}} \to 0$, and the **Two-Node $6\sigma$ Distal-AIS Servo Law** across 321/321 human cortical spiny cells) crosses from wetware to onboard `120 mm` glass with **strictly less continuity loss than one ordinary night of biological `N3` sleep**.
 
 ![Figure 4 · Strict sequential Ship-of-Theseus Crane-to-Glass serialization](./src/figures/fig4-ship-of-theseus-cutover.svg)
 
@@ -55,7 +55,7 @@ where **$T$** is the shared Species Template (compiled once and replicated optic
 
 ## Rebuilding the PDF & Verifying Integrity
 
-The 34-page PDF compiles reproducibly from [`src/manuscript.html`](./src/manuscript.html) using headless Chromium or Google Chrome (zero external TeX or network dependencies):
+The 35-page PDF compiles reproducibly from [`src/manuscript.html`](./src/manuscript.html) using headless Chromium or Google Chrome (zero external TeX or network dependencies):
 
 ```bash
 ./src/build-pdf.sh
@@ -74,7 +74,7 @@ sha256sum -c src/SHA256SUMS
   month       = dec,
   day         = {11},
   type        = {Extended Mathematical Monograph \& Defensive Prior-Art Preprint},
-  note        = {34 pp.; Equations 1--33, Tables 1--15, Figures 1--5. CC BY 4.0 \& 35 U.S.C. \S 102(a)(1) / EPC Art. 54(2) public prior-art disclosure}
+  note        = {v2.0.1, 35 pp.; Equations 1--33, Tables 1--15, Figures 1--5. CC BY 4.0 \& 35 U.S.C. \S 102(a)(1) / EPC Art. 54(2) public prior-art disclosure}
 }
 ```
 

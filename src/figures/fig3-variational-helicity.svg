@@ -9,10 +9,10 @@
     </marker>
   </defs>
   <rect x="12" y="6" width="252" height="154" rx="8" fill="#fff5f5" stroke="#feb2b2"/>
-  <text x="138" y="26" font-size="9.6" font-weight="700" text-anchor="middle" fill="#9b2c2c">Planar Rumination Micro-Eddy (&#x210B; = 0)</text>
+  <text x="138" y="26" font-size="9.6" font-weight="700" text-anchor="middle" fill="#9b2c2c">Planar Rumination Micro-Eddy (&#x210B;<tspan baseline-shift="sub" font-size="74%">E3</tspan> = 0)</text>
   <ellipse cx="138" cy="88" rx="62" ry="28" fill="none" stroke="#c53030" stroke-width="2" stroke-dasharray="5,3"/>
   <circle cx="200" cy="88" r="4" fill="#c53030"/>
-  <text x="138" y="135" font-size="8.2" text-anchor="middle" fill="#742a2a">&#x0394;V = 0 &#x21D2; &#x27E8;&#x2212;&#x2207;<tspan baseline-shift="sub" font-size="74%">G</tspan>V, &#x2207;&#x00D7;&#x03C9;&#x27E9; = 0</text>
+  <text x="138" y="135" font-size="8.2" text-anchor="middle" fill="#742a2a">&#x0394;V = 0 &#x21D2; &#x27E8;&#x2212;&#x2207;<tspan baseline-shift="sub" font-size="74%">G</tspan>V, curl<tspan baseline-shift="sub" font-size="74%">E3</tspan>&#x03C9;&#x27E9; = 0</text>
   <text x="138" y="149" font-size="8" text-anchor="middle" fill="#742a2a">Extinguished by Term 1 curl-gradient viscosity</text>
 
   <rect x="282" y="6" width="246" height="154" rx="8" fill="#eef5ff" stroke="#bfd8fb"/>
@@ -22,7 +22,7 @@
   <text x="405" y="149" font-size="8" text-anchor="middle" fill="#2b5797">0.0000 Sacred-KL tax; zero loop latency</text>
 
   <rect x="546" y="6" width="262" height="154" rx="8" fill="#edfcf9" stroke="#99f6e4"/>
-  <text x="677" y="26" font-size="9.6" font-weight="700" text-anchor="middle" fill="#0f5132">Beltrami Corkscrew Deliberation (&#x210B; &gt; 0)</text>
+  <text x="677" y="26" font-size="9.6" font-weight="700" text-anchor="middle" fill="#0f5132">Beltrami Corkscrew Deliberation (&#x210B;<tspan baseline-shift="sub" font-size="74%">E3</tspan> &gt; 0)</text>
   <path d="M 580 116 C 600 66, 635 128, 655 84 C 675 42, 710 108, 735 64 C 750 40, 770 52, 786 44" fill="none" stroke="#0f766e" stroke-width="2.3" marker-end="url(#arr)"/>
   <text x="677" y="135" font-size="8.2" text-anchor="middle" fill="#0f5132">Rotates across G<tspan baseline-shift="super" font-size="74%">0</tspan> crease WHILE climbing &#x2212;&#x2207;<tspan baseline-shift="sub" font-size="74%">G</tspan>V</text>
   <text x="677" y="149" font-size="8" text-anchor="middle" fill="#0f5132">Anneals via Banach Coda (&#x03BA; &lt; 1) to crisp commit</text>

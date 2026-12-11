@@ -27,10 +27,10 @@
   <text x="297" y="65" font-size="8.1" fill="#525a65">&#x2022; Exact whole-brain autodiff Jacobians J<tspan baseline-shift="sub" font-size="74%">&#x2113;&#x2192;L</tspan></text>
   <text x="297" y="81" font-size="8.1" fill="#525a65">&#x2022; 96–99% weight fossils stripped globally!</text>
   <text x="297" y="97" font-size="8.1" fill="#525a65">&#x2022; Coifman–Lafon G<tspan baseline-shift="super" font-size="74%">0</tspan> + Unitary Procrustes R</text>
-  <text x="297" y="113" font-size="8.1" fill="#525a65">&#x2022; Chebyshev L<tspan baseline-shift="sub" font-size="74%">&#x221E;</tspan> + Babai etch (18 h–6.2 d)</text>
+  <text x="297" y="113" font-size="8.1" fill="#525a65">&#x2022; Chebyshev L<tspan baseline-shift="sub" font-size="74%">&#x221E;</tspan> + Babai etch (17.4 h–2.9 d raw)</text>
   <rect x="297" y="128" width="226" height="48" rx="5" fill="#ffffff" stroke="#7fd4c4"/>
   <text x="410" y="146" font-size="8.1" font-weight="600" text-anchor="middle" fill="#0f5132">Offline Etch While Living on Crane</text>
-  <text x="410" y="161" font-size="7.8" text-anchor="middle" fill="#525a65">1–2 120 mm Silica/MPLC platters (0.8–3.2 TB)</text>
+  <text x="410" y="161" font-size="7.8" text-anchor="middle" fill="#525a65">0.8–3.2 TB diff D (4–10 D&#x2218;T wafers onboard)</text>
 
   <!-- Stage III -->
   <rect x="558" y="10" width="250" height="180" rx="8" fill="#eef5ff" stroke="#2573d9" stroke-width="2"/>

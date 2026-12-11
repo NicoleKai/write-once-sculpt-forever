@@ -78,7 +78,7 @@
 
   <rect x="444" y="322" width="176" height="82" rx="8" fill="#ffffff" stroke="#cfd6df" stroke-width="1.2"/>
   <text x="532" y="342" font-size="9.8" font-weight="700" text-anchor="middle" fill="#17191c">Minimax Consolidation</text>
-  <text x="532" y="357" font-size="8.4" text-anchor="middle" fill="#525a65">Helicity meta-loss (&#x210B; &gt; 0) +</text>
+  <text x="532" y="357" font-size="8.4" text-anchor="middle" fill="#525a65">Helicity meta-loss (&#x210B;<tspan baseline-shift="sub" font-size="74%">E3</tspan> &gt; 0) +</text>
   <text x="532" y="370" font-size="8.4" text-anchor="middle" fill="#525a65">Chebyshev L<tspan baseline-shift="sub" font-size="74%">&#x221E;</tspan> KL cone +</text>
   <text x="532" y="383" font-size="8.4" text-anchor="middle" fill="#525a65">Babai voxel error-feedback</text>
 
