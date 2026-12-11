@@ -30,7 +30,7 @@
   <text x="297" y="113" font-size="8.1" fill="#525a65">&#x2022; Chebyshev L<tspan baseline-shift="sub" font-size="74%">&#x221E;</tspan> + Babai etch (17.4 h–2.9 d raw)</text>
   <rect x="297" y="128" width="226" height="48" rx="5" fill="#ffffff" stroke="#7fd4c4"/>
   <text x="410" y="146" font-size="8.1" font-weight="600" text-anchor="middle" fill="#0f5132">Offline Etch of Personal D While on Crane</text>
-  <text x="410" y="161" font-size="7.8" text-anchor="middle" fill="#525a65">1–2 custom D wafers + 4–10 mass-repl. T in series</text>
+  <text x="410" y="161" font-size="7.8" text-anchor="middle" fill="#525a65">1–2 custom D wafers + 4–10 foundry-repl. T in series</text>
 
   <!-- Stage III -->
   <rect x="558" y="10" width="250" height="180" rx="8" fill="#eef5ff" stroke="#2573d9" stroke-width="2"/>

@@ -9,10 +9,10 @@
     </marker>
   </defs>
   <rect x="12" y="6" width="252" height="154" rx="8" fill="#fff5f5" stroke="#feb2b2"/>
-  <text x="138" y="26" font-size="9.6" font-weight="700" text-anchor="middle" fill="#9b2c2c">Planar Rumination Micro-Eddy (&#x210B;<tspan baseline-shift="sub" font-size="74%">&#x039E;</tspan> = 0)</text>
+  <text x="138" y="26" font-size="9.6" font-weight="700" text-anchor="middle" fill="#9b2c2c">Zero-Climb / Coplanar Stall (&#x210B;<tspan baseline-shift="sub" font-size="74%">&#x039E;</tspan> = 0)</text>
   <ellipse cx="138" cy="88" rx="62" ry="28" fill="none" stroke="#c53030" stroke-width="2" stroke-dasharray="5,3"/>
   <circle cx="200" cy="88" r="4" fill="#c53030"/>
-  <text x="138" y="135" font-size="8.2" text-anchor="middle" fill="#742a2a">&#x0394;V = 0 &#x21D2; (&#x03C9; &#x2227; d&#x03C9;)(&#x039E;<tspan baseline-shift="sub" font-size="74%">atlas</tspan>) = 0</text>
+  <text x="138" y="135" font-size="8.2" text-anchor="middle" fill="#742a2a">dV = 0 or coplanar &#x21D2; (&#x2212;dV &#x2227; d&#x03C9;)(&#x039E;<tspan baseline-shift="sub" font-size="74%">atlas</tspan>) = 0</text>
   <text x="138" y="149" font-size="8" text-anchor="middle" fill="#742a2a">Extinguished by Term 1 curl-gradient viscosity</text>
 
   <rect x="282" y="6" width="246" height="154" rx="8" fill="#eef5ff" stroke="#bfd8fb"/>
