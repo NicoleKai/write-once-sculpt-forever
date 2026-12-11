@@ -1,0 +1,56 @@
+<svg viewBox="0 0 820 236" width="820" height="236" xmlns="http://www.w3.org/2000/svg" style="font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Liberation Sans', 'DejaVu Sans', 'Cambria Math', sans-serif;">
+  <rect width="820" height="236" rx="10" fill="#ffffff"/>
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2573d9"/>
+    </marker>
+  </defs>
+  <text x="16" y="22" font-size="10.6" font-weight="700" fill="#17191c">AI-accelerated physics-floor timeline: ~2036 Breakthrough human Theseus &amp; ~2041 elective clinic (vs. legacy 2058)</text>
+  <text x="16" y="37" font-size="8.3" fill="#6e7681">Diamond = central year; bar = low–high range (15 px/yr linear scale). Live human Theseus harvests Species Template T to unlock cryopreserved Eq. 30.</text>
+
+  <g stroke="#e5e8ec" stroke-width="1">
+    <line x1="265" y1="56" x2="265" y2="218"/><line x1="340" y1="56" x2="340" y2="218"/>
+    <line x1="415" y1="56" x2="415" y2="218"/><line x1="490" y1="56" x2="490" y2="218"/>
+    <line x1="565" y1="56" x2="565" y2="218"/><line x1="640" y1="56" x2="640" y2="218"/>
+    <line x1="715" y1="56" x2="715" y2="218"/><line x1="790" y1="56" x2="790" y2="218"/>
+    <line x1="258" y1="56" x2="800" y2="56"/>
+  </g>
+  <g font-size="8.3" fill="#6e7681" text-anchor="middle">
+    <text x="265" y="50">2025</text><text x="340" y="50">2030</text><text x="415" y="50">2035</text><text x="490" y="50">2040</text>
+    <text x="565" y="50">2045</text><text x="640" y="50">2050</text><text x="715" y="50">2055</text><text x="790" y="50">2060</text>
+  </g>
+
+  <text x="16" y="79" font-size="8.9" fill="#2c3138">Foundry G5/G4/G8 spins &amp; rodent AIS bench</text>
+  <line x1="295" y1="76" x2="355" y2="76" stroke="#9aa2ad" stroke-width="1.6"/>
+  <polygon points="325,70 331,76 325,82 319,76" fill="#8c95a1"/>
+  <text x="325" y="67" font-size="7.8" text-anchor="middle" fill="#525a65">2029</text>
+
+  <text x="16" y="105" font-size="8.9" fill="#2c3138">Rodent Crane-to-Glass &amp; whole-fly/mouse</text>
+  <line x1="325" y1="102" x2="400" y2="102" stroke="#9aa2ad" stroke-width="1.6"/>
+  <polygon points="355,96 361,102 355,108 349,102" fill="#8c95a1"/>
+  <text x="355" y="93" font-size="7.8" text-anchor="middle" fill="#525a65">2031</text>
+
+  <text x="16" y="131" font-size="8.9" fill="#2c3138">Macaque Theseus &amp; monolithic MPLC glass</text>
+  <line x1="355" y1="128" x2="430" y2="128" stroke="#9aa2ad" stroke-width="1.6"/>
+  <polygon points="385,122 391,128 385,134 379,128" fill="#8c95a1"/>
+  <text x="385" y="119" font-size="7.8" text-anchor="middle" fill="#525a65">2033</text>
+
+  <text x="16" y="157" font-size="9.0" font-weight="700" fill="#17191c">First Human Theseus (Breakthrough Tier)</text>
+  <line x1="385" y1="154" x2="490" y2="154" stroke="#2573d9" stroke-width="2.2"/>
+  <polygon points="430,147 437,154 430,161 423,154" fill="#2573d9"/>
+  <text x="430" y="144" font-size="8.1" font-weight="700" text-anchor="middle" fill="#154c99">~2036</text>
+  <line x1="748" y1="154" x2="498" y2="154" stroke="#2573d9" stroke-width="1.15" stroke-dasharray="3.5,2.5" marker-end="url(#arr-blue)"/>
+  <text x="623" y="148" font-size="7.6" font-weight="600" text-anchor="middle" fill="#154c99">&#x2212;22 yr shift (AI math + 3–6 TB live Theseus)</text>
+  <polygon points="760,148 766,154 760,160 754,154" fill="#ffffff" stroke="#9aa2ad" stroke-width="1.3" stroke-dasharray="2,1.5"/>
+  <text x="760" y="144" font-size="7.5" text-anchor="middle" fill="#7c8591">legacy 2058</text>
+
+  <text x="16" y="183" font-size="8.9" font-weight="600" fill="#0f5132">Elective Outpatient + Nanite Exobody</text>
+  <line x1="445" y1="180" x2="595" y2="180" stroke="#0f766e" stroke-width="2.0"/>
+  <polygon points="505,174 511,180 505,186 499,180" fill="#0f766e"/>
+  <text x="505" y="171" font-size="8.0" font-weight="700" text-anchor="middle" fill="#0f5132">~2041</text>
+
+  <text x="16" y="209" font-size="8.9" fill="#4c3d75">Cryopreserved / ASC track (Eq. 30 + T)</text>
+  <line x1="475" y1="206" x2="760" y2="206" stroke="#7c69ab" stroke-width="1.6"/>
+  <polygon points="580,200 586,206 580,212 574,206" fill="#7c69ab"/>
+  <text x="580" y="197" font-size="7.9" font-weight="600" text-anchor="middle" fill="#4c3d75">~2046</text>
+</svg>

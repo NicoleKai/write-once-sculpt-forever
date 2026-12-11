@@ -1,0 +1,49 @@
+<svg viewBox="0 0 820 202" width="820" height="202" xmlns="http://www.w3.org/2000/svg" style="font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Liberation Sans', 'DejaVu Sans', 'Cambria Math', sans-serif;">
+  <rect width="820" height="202" rx="10" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#7c8591"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2573d9"/>
+    </marker>
+  </defs>
+  <!-- Stage I -->
+  <rect x="12" y="10" width="250" height="180" rx="8" fill="#fef9ec" stroke="#d69e2e" stroke-width="1.3"/>
+  <text x="137" y="30" font-size="9.3" font-weight="700" text-anchor="middle" fill="#744210">Stage I &#x00B7; Months 1–4: 100% Neural Swap</text>
+  <text x="24" y="49" font-size="8.1" fill="#525a65">&#x2022; Pure spike-to-spike 1:1 Modality A swap</text>
+  <text x="24" y="65" font-size="8.1" fill="#525a65">&#x2022; Read-Before-Write FPO &#x2265; 99.9% (&#x00A7;9.1; Eq. 32 servo)</text>
+  <text x="24" y="81" font-size="8.1" fill="#525a65">&#x2022; Zero manifold folding while wetware active</text>
+  <text x="24" y="97" font-size="8.1" fill="#525a65">&#x2022; J-space zero-mean (&#x03C3;<tspan baseline-shift="sub" font-size="74%">ac</tspan> &#x2192; 0, Eq. 31)</text>
+  <text x="24" y="113" font-size="8.1" fill="#525a65">&#x2022; Wetware canopy retires at 100% completion</text>
+  <rect x="24" y="128" width="226" height="48" rx="5" fill="#ffffff" stroke="#e5b869"/>
+  <text x="137" y="146" font-size="8.1" font-weight="600" text-anchor="middle" fill="#744210">Clinic CMOS "Migration Crane" (&#x2264;1 ms)</text>
+  <text x="137" y="161" font-size="7.8" text-anchor="middle" fill="#525a65">Keeps E<tspan baseline-shift="sub" font-size="74%">proc</tspan>(t) &lt; E<tspan baseline-shift="sub" font-size="74%">mild_alcohol</tspan> (BAC 0.04%)</text>
+
+  <!-- Stage II -->
+  <rect x="285" y="10" width="250" height="180" rx="8" fill="#edfcf9" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="410" y="30" font-size="9.3" font-weight="700" text-anchor="middle" fill="#0f5132">Stage II &#x00B7; Post-Swap: Serialize to Glass</text>
+  <text x="297" y="49" font-size="8.1" fill="#525a65">&#x2022; 100%-digital differentiable whole-brain graph</text>
+  <text x="297" y="65" font-size="8.1" fill="#525a65">&#x2022; Exact whole-brain autodiff Jacobians J<tspan baseline-shift="sub" font-size="74%">&#x2113;&#x2192;L</tspan></text>
+  <text x="297" y="81" font-size="8.1" fill="#525a65">&#x2022; 96–99% weight fossils stripped globally!</text>
+  <text x="297" y="97" font-size="8.1" fill="#525a65">&#x2022; Coifman–Lafon G<tspan baseline-shift="super" font-size="74%">0</tspan> + Unitary Procrustes R</text>
+  <text x="297" y="113" font-size="8.1" fill="#525a65">&#x2022; Chebyshev L<tspan baseline-shift="sub" font-size="74%">&#x221E;</tspan> + Babai etch (18 h–6.2 d)</text>
+  <rect x="297" y="128" width="226" height="48" rx="5" fill="#ffffff" stroke="#7fd4c4"/>
+  <text x="410" y="146" font-size="8.1" font-weight="600" text-anchor="middle" fill="#0f5132">Offline Etch While Living on Crane</text>
+  <text x="410" y="161" font-size="7.8" text-anchor="middle" fill="#525a65">1–2 120 mm Silica/MPLC platters (0.8–3.2 TB)</text>
+
+  <!-- Stage III -->
+  <rect x="558" y="10" width="250" height="180" rx="8" fill="#eef5ff" stroke="#2573d9" stroke-width="2"/>
+  <text x="683" y="30" font-size="9.3" font-weight="700" text-anchor="middle" fill="#154c99">Stage III &#x00B7; Lockstep &amp; Atomic Cutover</text>
+  <text x="570" y="49" font-size="8.1" fill="#2b5797">&#x2022; Etched Glass + SLM O shadow live Crane</text>
+  <text x="570" y="65" font-size="8.1" fill="#2b5797">  on identical inputs u<tspan baseline-shift="sub" font-size="74%">t</tspan> across wake/sleep</text>
+  <text x="570" y="81" font-size="8.1" fill="#2b5797">&#x2022; Verifies Eq. (33) &amp; all 5 J-space gates live</text>
+  <text x="570" y="97" font-size="8.1" fill="#2b5797">&#x2022; Single-timestep atomic state handover</text>
+  <text x="570" y="113" font-size="8.1" fill="#2b5797">&#x2022; Clinic CMOS Crane powered down</text>
+  <rect x="570" y="128" width="226" height="48" rx="5" fill="#ffffff" stroke="#9ec5fe"/>
+  <text x="683" y="146" font-size="8.1" font-weight="600" text-anchor="middle" fill="#154c99">120 mm Skull-Sized Onboard Exobody Stack</text>
+  <text x="683" y="161" font-size="7.8" text-anchor="middle" fill="#2b5797">Dynamic Nanite LOD 3..0 (25–95 GB) &#x00B7; Zero Forks</text>
+
+  <line x1="262" y1="100" x2="281" y2="100" stroke="#7c8591" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="535" y1="100" x2="554" y2="100" stroke="#2573d9" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+</svg>

@@ -1,0 +1,98 @@
+<svg viewBox="0 0 820 432" width="820" height="432" xmlns="http://www.w3.org/2000/svg" style="font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Liberation Sans', 'DejaVu Sans', 'Cambria Math', sans-serif;">
+  <rect width="820" height="432" rx="10" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#7c8591"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2573d9"/>
+    </marker>
+  </defs>
+  <text x="16" y="22" font-size="11.2" font-weight="700" fill="#17191c">Light computes the unitary base &amp; Hermite macro-blocks; only 5-gate consolidated plates reach the glass</text>
+
+  <!-- Row 1 -->
+  <rect x="16" y="34" width="232" height="68" rx="8" fill="#ffffff" stroke="#cfd6df" stroke-width="1.2"/>
+  <text x="132" y="54" font-size="10.2" font-weight="700" text-anchor="middle" fill="#17191c">Three-Channel Scan</text>
+  <text x="132" y="70" font-size="8.8" text-anchor="middle" fill="#525a65">Record-first activity &#x2192; Ultrastructure</text>
+  <text x="132" y="84" font-size="8.8" text-anchor="middle" fill="#525a65">+ per-cell PRISM molecular barcodes</text>
+
+  <rect x="286" y="34" width="248" height="68" rx="8" fill="#eef5ff" stroke="#2573d9" stroke-width="2"/>
+  <text x="410" y="54" font-size="10.2" font-weight="700" text-anchor="middle" fill="#154c99">Data Plates (Project Silica)</text>
+  <text x="410" y="70" font-size="8.8" text-anchor="middle" fill="#2b5797">~2.4 PB source graph, barcodes, traces</text>
+  <text x="410" y="84" font-size="8.8" text-anchor="middle" fill="#2b5797">Content-addressed BLAKE3 Merkle roots</text>
+
+  <rect x="572" y="34" width="232" height="68" rx="8" fill="#ffffff" stroke="#cfd6df" stroke-width="1.2"/>
+  <text x="688" y="54" font-size="10.2" font-weight="700" text-anchor="middle" fill="#17191c">Riemannian-Optical Compiler</text>
+  <text x="688" y="70" font-size="8.8" text-anchor="middle" fill="#525a65">Reserved dynamics + Causal-Fisher G<tspan baseline-shift="sub" font-size="74%">&#x2113;</tspan></text>
+  <text x="688" y="84" font-size="8.8" text-anchor="middle" fill="#525a65">A<tspan baseline-shift="sub" font-size="74%">2</tspan> &#x2261; 0 Hermite &amp; Nanite LOD 3..0 DAG</text>
+
+  <line x1="248" y1="68" x2="282" y2="68" stroke="#7c8591" stroke-width="1.3" marker-end="url(#arr)"/>
+  <line x1="534" y1="68" x2="568" y2="68" stroke="#7c8591" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Row 2 -->
+  <rect x="16" y="128" width="788" height="154" rx="10" fill="#f3f5f8" stroke="#dcdfe5" stroke-width="1.2"/>
+  <text x="30" y="147" font-size="10" font-weight="700" fill="#17191c">Closed-loop optical-Riemannian runtime (macro-blocks + T = 2 Strang workspace + Banach Coda &#x03BA; &lt; 1)</text>
+
+  <path d="M 122 186 L 122 162 L 689 162 L 689 184" fill="none" stroke="#2573d9" stroke-width="1.3" marker-end="url(#arr-blue)"/>
+  <text x="408" y="158" font-size="8.4" text-anchor="middle" fill="#2573d9">next macro-step wavefront + 968.8 KiB Hermite Micro-ODE aperture pre-route</text>
+
+  <rect x="30" y="188" width="186" height="78" rx="8" fill="#ffffff" stroke="#cfd6df" stroke-width="1.2"/>
+  <text x="123" y="207" font-size="9.8" font-weight="700" text-anchor="middle" fill="#17191c">Hybrid Stage &#x03C3;<tspan baseline-shift="sub" font-size="74%">He</tspan></text>
+  <text x="123" y="222" font-size="8.5" text-anchor="middle" fill="#525a65">Square-law / &#x03C7;<tspan baseline-shift="super" font-size="72%">(2)</tspan> He<tspan baseline-shift="sub" font-size="74%">2</tspan>(z) mix,</text>
+  <text x="123" y="235" font-size="8.5" text-anchor="middle" fill="#525a65">spherical divisive norm,</text>
+  <text x="123" y="248" font-size="8.5" text-anchor="middle" fill="#525a65">968.8 KiB 28-layer ODE scout</text>
+
+  <rect x="242" y="188" width="166" height="78" rx="8" fill="#fef9ec" stroke="#d69e2e" stroke-width="1.3"/>
+  <text x="325" y="207" font-size="9.8" font-weight="700" text-anchor="middle" fill="#744210">Hippocampal SLM O</text>
+  <text x="325" y="222" font-size="8.5" text-anchor="middle" fill="#744210">Pass-2 sparse typed edits</text>
+  <text x="325" y="235" font-size="8.5" text-anchor="middle" fill="#744210">inside ker(J<tspan baseline-shift="sub" font-size="74%">&#x2113;</tspan><tspan baseline-shift="super" font-size="72%">&#x22A4;</tspan> U<tspan baseline-shift="sub" font-size="74%">sacred</tspan>)</text>
+  <text x="325" y="248" font-size="8.5" text-anchor="middle" fill="#744210">O(&#x03B5;&#x00B2;) &lt; 5e-5 double-zero</text>
+
+  <rect x="434" y="188" width="136" height="78" rx="8" fill="#edfcf9" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="502" y="207" font-size="9.8" font-weight="700" text-anchor="middle" fill="#0f5132">Digital Thalamus</text>
+  <text x="502" y="222" font-size="8.5" text-anchor="middle" fill="#0f5132">0.23 Mbit KL sensor</text>
+  <text x="502" y="235" font-size="8.5" text-anchor="middle" fill="#0f5132">Radius R*(S, &#x2113;) &amp;</text>
+  <text x="502" y="248" font-size="8.5" text-anchor="middle" fill="#0f5132">Nanite LOD 3..0 cut</text>
+
+  <rect x="596" y="188" width="194" height="78" rx="8" fill="#eef5ff" stroke="#2573d9" stroke-width="2.1"/>
+  <text x="693" y="207" font-size="9.8" font-weight="700" text-anchor="middle" fill="#154c99">Glass Operator Plates</text>
+  <text x="693" y="222" font-size="8.5" text-anchor="middle" fill="#2b5797">Unitary Template T (shared)</text>
+  <text x="693" y="235" font-size="8.5" text-anchor="middle" fill="#2b5797">Procrustes Diff D (0.8–3.2 TB)</text>
+  <text x="693" y="248" font-size="8.5" text-anchor="middle" fill="#2b5797">Consolidated P<tspan baseline-shift="sub" font-size="74%">1</tspan> &#x2026; P<tspan baseline-shift="sub" font-size="74%">n</tspan></text>
+
+  <line x1="596" y1="227" x2="574" y2="227" stroke="#2573d9" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+  <line x1="434" y1="227" x2="412" y2="227" stroke="#2573d9" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+  <line x1="242" y1="227" x2="220" y2="227" stroke="#2573d9" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+  <line x1="689" y1="102" x2="689" y2="184" stroke="#7c8591" stroke-width="1.3" marker-end="url(#arr)"/>
+  <text x="742" y="119" font-size="8.4" text-anchor="middle" fill="#525a65">T, D (R<tspan baseline-shift="sub" font-size="74%">person</tspan>)</text>
+
+  <!-- Row 3 -->
+  <rect x="26" y="348" width="15" height="15" rx="3" fill="#eef5ff" stroke="#2573d9" stroke-width="2"/>
+  <text x="48" y="360" font-size="8.6" fill="#434952">Glass: written once, never edited</text>
+
+  <rect x="234" y="322" width="182" height="82" rx="8" fill="#ffffff" stroke="#cfd6df" stroke-width="1.2"/>
+  <text x="325" y="342" font-size="9.8" font-weight="700" text-anchor="middle" fill="#17191c">AI-Control Writer Triad</text>
+  <text x="325" y="357" font-size="8.4" text-anchor="middle" fill="#525a65">Strong AI drafts typed edits;</text>
+  <text x="325" y="370" font-size="8.4" text-anchor="middle" fill="#525a65">trusted monitor scores side-effects;</text>
+  <text x="325" y="383" font-size="8.4" text-anchor="middle" fill="#525a65">self ratifies &amp; signs</text>
+
+  <rect x="444" y="322" width="176" height="82" rx="8" fill="#ffffff" stroke="#cfd6df" stroke-width="1.2"/>
+  <text x="532" y="342" font-size="9.8" font-weight="700" text-anchor="middle" fill="#17191c">Minimax Consolidation</text>
+  <text x="532" y="357" font-size="8.4" text-anchor="middle" fill="#525a65">Helicity meta-loss (&#x210B; &gt; 0) +</text>
+  <text x="532" y="370" font-size="8.4" text-anchor="middle" fill="#525a65">Chebyshev L<tspan baseline-shift="sub" font-size="74%">&#x221E;</tspan> KL cone +</text>
+  <text x="532" y="383" font-size="8.4" text-anchor="middle" fill="#525a65">Babai voxel error-feedback</text>
+
+  <rect x="644" y="322" width="160" height="82" rx="8" fill="#ffffff" stroke="#cfd6df" stroke-width="1.2"/>
+  <text x="724" y="342" font-size="9.8" font-weight="700" text-anchor="middle" fill="#17191c">Prior-Plate Fork Gate</text>
+  <text x="724" y="357" font-size="8.4" text-anchor="middle" fill="#525a65">5 J-space identity gates +</text>
+  <text x="724" y="370" font-size="8.4" text-anchor="middle" fill="#525a65">blind 2AFC duet veto;</text>
+  <text x="724" y="383" font-size="8.4" text-anchor="middle" fill="#525a65">burn &amp; hash-link P<tspan baseline-shift="sub" font-size="74%">n+1</tspan></text>
+
+  <line x1="325" y1="322" x2="325" y2="270" stroke="#7c8591" stroke-width="1.3" marker-end="url(#arr)"/>
+  <text x="303" y="302" font-size="8.4" fill="#525a65">edits</text>
+  <path d="M 358 266 L 358 298 L 532 298 L 532 318" fill="none" stroke="#7c8591" stroke-width="1.3" marker-end="url(#arr)"/>
+  <text x="448" y="294" font-size="8.4" text-anchor="middle" fill="#525a65">on SLM pixel fill</text>
+  <line x1="620" y1="363" x2="640" y2="363" stroke="#7c8591" stroke-width="1.3" marker-end="url(#arr)"/>
+  <line x1="724" y1="322" x2="724" y2="270" stroke="#2573d9" stroke-width="1.4" marker-end="url(#arr-blue)"/>
+  <text x="731" y="302" font-size="8.2" fill="#2573d9">new plate P<tspan baseline-shift="sub" font-size="74%">n+1</tspan></text>
+</svg>
