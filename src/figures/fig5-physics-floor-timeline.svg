@@ -40,11 +40,11 @@
   <polygon points="430,147 437,154 430,161 423,154" fill="#2573d9"/>
   <text x="430" y="144" font-size="8.1" font-weight="700" text-anchor="middle" fill="#154c99">~2036</text>
   <line x1="748" y1="154" x2="498" y2="154" stroke="#2573d9" stroke-width="1.15" stroke-dasharray="3.5,2.5" marker-end="url(#arr-blue)"/>
-  <text x="623" y="148" font-size="7.6" font-weight="600" text-anchor="middle" fill="#154c99">&#x2212;22 yr shift (AI math + 3–6 TB live Theseus)</text>
+  <text x="623" y="148" font-size="7.6" font-weight="600" text-anchor="middle" fill="#154c99">&#x2212;22 yr shift (AI math + 6–12 TB live Theseus)</text>
   <polygon points="760,148 766,154 760,160 754,154" fill="#ffffff" stroke="#9aa2ad" stroke-width="1.3" stroke-dasharray="2,1.5"/>
   <text x="760" y="144" font-size="7.5" text-anchor="middle" fill="#7c8591">legacy 2058</text>
 
-  <text x="16" y="183" font-size="8.9" font-weight="600" fill="#0f5132">Elective Outpatient + Nanite Exobody</text>
+  <text x="16" y="183" font-size="8.9" font-weight="600" fill="#0f5132">Elective Ambulatory + Nanite Exobody</text>
   <line x1="445" y1="180" x2="595" y2="180" stroke="#0f766e" stroke-width="2.0"/>
   <polygon points="505,174 511,180 505,186 499,180" fill="#0f766e"/>
   <text x="505" y="171" font-size="8.0" font-weight="700" text-anchor="middle" fill="#0f5132">~2041</text>
