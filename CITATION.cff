@@ -5,7 +5,7 @@ authors:
   - alias: "Nikoru"
     name: "Nikoru"
 date-released: "2026-12-11"
-version: "2.0.3"
+version: "2.0.4"
 repository-code: "https://github.com/NicoleKai/write-once-sculpt-forever"
 url: "https://github.com/NicoleKai/write-once-sculpt-forever"
 license: "CC-BY-4.0"
@@ -21,12 +21,12 @@ keywords:
   - Hermite polynomial chaos
   - Cognitive Nanite
   - Discrete Exterior Calculus
-  - Arnold-Beltrami helicity
+  - Hodge ascent-vorticity cross-helicity
   - continual learning
   - Ship of Theseus neural migration
   - defensive prior art
 abstract: >-
-  Extended mathematical monograph (v2.0.3) deriving a falsifiable Riemannian-optical
+  Extended mathematical monograph (v2.0.4) deriving a falsifiable Riemannian-optical
   runtime, consolidation architecture, and four-month in-vivo Ship-of-Theseus
   microrobotic migration path across all 8.6e10 whole-brain neurons (~8,300 swaps/s)
   for uploaded biogenic intelligence. Explains via Downstream Causal-Fisher

@@ -1,11 +1,11 @@
 # Write Once, Sculpt Forever: A Riemannian-Optical Architecture for Uploaded Biogenic Intelligence
 
-**Extended Mathematical Monograph & Defensive Prior-Art Preprint (`v2.0.3`)**  
+**Extended Mathematical Monograph & Defensive Prior-Art Preprint (`v2.0.4`)**  
 **Author:** Nikoru · **Date:** December 11, 2026 · **License:** CC BY 4.0 + Irrevocable Defensive Prior-Art Dedication (`35 U.S.C. § 102(a)(1)` / `EPC Art. 54(2)`)
 
 | Artifact | Format | Purpose |
 | :--- | :--- | :--- |
-| **[`Write-Once-Sculpt-Forever-Extended-Edition.pdf`](./Write-Once-Sculpt-Forever-Extended-Edition.pdf)** | **37-Page Archival PDF (Root)** | Typeset monograph (`v2.0.3`; Equations 1–33, Tables 1–15, Figures 1–5, 57 Sources) |
+| **[`Write-Once-Sculpt-Forever-Extended-Edition.pdf`](./Write-Once-Sculpt-Forever-Extended-Edition.pdf)** | **37-Page Archival PDF (Root)** | Typeset monograph (`v2.0.4`; Equations 1–33, Tables 1–15, Figures 1–5, 57 Sources) |
 | **[`MANUSCRIPT.md`](./MANUSCRIPT.md)** | **GitHub-Native LaTeX Markdown** | Full unabridged text rendered inline on GitHub with MathJax equations & SVG figures |
 | **[`PRIOR_ART_DEDICATION.md`](./PRIOR_ART_DEDICATION.md)** | **Statutory Prior-Art Index (`D1–D12`)** | Enabling patent-barring technical disclosure under USPTO / EPO / JPO / WIPO standards |
 | **[`src/manuscript.html`](./src/manuscript.html)** | **Self-Contained HTML5 + MathML** | Zero-dependency print master (rebuilds the exact 37-page PDF via `./src/build-pdf.sh`) |
@@ -74,7 +74,7 @@ sha256sum -c src/SHA256SUMS
   month       = dec,
   day         = {11},
   type        = {Extended Mathematical Monograph \& Defensive Prior-Art Preprint},
-  note        = {v2.0.3, 37 pp.; Equations 1--33, Tables 1--15, Figures 1--5. CC BY 4.0 \& 35 U.S.C. \S 102(a)(1) / EPC Art. 54(2) public prior-art disclosure}
+  note        = {v2.0.4, 37 pp.; Equations 1--33, Tables 1--15, Figures 1--5. CC BY 4.0 \& 35 U.S.C. \S 102(a)(1) / EPC Art. 54(2) public prior-art disclosure}
 }
 ```
 
