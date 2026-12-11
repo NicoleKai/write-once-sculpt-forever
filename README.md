@@ -5,11 +5,11 @@
 
 | Artifact | Format | Purpose |
 | :--- | :--- | :--- |
-| **[`Write-Once-Sculpt-Forever-Extended-Edition.pdf`](./Write-Once-Sculpt-Forever-Extended-Edition.pdf)** | **34-Page Archival PDF** | Typeset monograph (Equations 1–33, Tables 1–15, Figures 1–5, 57 Sources) |
+| **[`Write-Once-Sculpt-Forever-Extended-Edition.pdf`](./Write-Once-Sculpt-Forever-Extended-Edition.pdf)** | **34-Page Archival PDF (Root)** | Typeset monograph (Equations 1–33, Tables 1–15, Figures 1–5, 57 Sources) |
 | **[`MANUSCRIPT.md`](./MANUSCRIPT.md)** | **GitHub-Native LaTeX Markdown** | Full unabridged text rendered inline on GitHub with MathJax equations & SVG figures |
-| **[`manuscript.html`](./manuscript.html)** | **Self-Contained HTML5 + MathML** | Zero-dependency print master (rebuilds the exact 34-page PDF via `./scripts/build-pdf.sh`) |
 | **[`PRIOR_ART_DEDICATION.md`](./PRIOR_ART_DEDICATION.md)** | **Statutory Prior-Art Index (`D1–D12`)** | Enabling patent-barring technical disclosure under USPTO / EPO / JPO / WIPO standards |
-| **[`SHA256SUMS`](./SHA256SUMS)** | **Cryptographic Digest Ledger** | Verifiable SHA-256 checksums anchoring exact publication contents |
+| **[`src/manuscript.html`](./src/manuscript.html)** | **Self-Contained HTML5 + MathML** | Zero-dependency print master (rebuilds the exact 34-page PDF via `./src/build-pdf.sh`) |
+| **[`src/SHA256SUMS`](./src/SHA256SUMS)** | **Cryptographic Digest Ledger** | Verifiable SHA-256 checksums anchoring exact publication contents |
 
 ---
 
@@ -23,7 +23,7 @@ $$
 
 where **$T$** is the shared Species Template (compiled once and replicated optically), **$D$** is the `0.8–3.2 TB` personal differential occupying **1–2 skull-sized (`120 mm`) glass platters**, **$P_1 \dots P_n$** are append-only consolidated plates burned across lived digital time, **$O$** is the Strang Pass-2 hippocampal modulator holding live plasticity inside the multi-layer Causal-Jacobian nullspace $\ker(J_\ell^\top U_{\text{sacred}})$, **$\sigma$** is the hybrid square-law / $\chi^{(2)}$ Hermite nonlinearity stage, and **$u_t$** is ascending sensory and interoceptive input.
 
-![Figure 1 · Architecture: 10 organs, closed-loop optical runtime, and minimax consolidation](./figures/fig1-architecture.svg)
+![Figure 1 · Architecture: 10 organs, closed-loop optical runtime, and minimax consolidation](./src/figures/fig1-architecture.svg)
 
 ---
 
@@ -40,9 +40,9 @@ where **$T$** is the shared Species Template (compiled once and replicated optic
 5. **Catastrophic Forgetting, Drift, & Unbroken Continuity Across Wetware-to-Glass Migration (§6–§9):**  
    Two-pass Strang splitting inside $\ker(J_\ell^\top U_{\text{sacred}})$ achieves **`0.0000` nats KL** on bypassed sheets (`0.88×` net thought latency), **Chebyshev $L_\infty$ minimax cones + Cholesky–Babai nearest-plane voxel feedback** protect every individual cherished memory across plate squashes, **five quantitative $J$-space gates** prevent rank-1 persona caricature collapse ($d_{\text{eff}}$), and **four-month *in-vivo* Ship-of-Theseus microrobotic migration** (`FPO ≥ 99.9%`, `EBO < BAC 0.04%`, Causal-Fisher $\sigma_{\text{ac}} \to 0$, and the **Two-Node $6\sigma$ Distal-AIS Servo Law** across 321/321 human cortical spiny cells) crosses from wetware to onboard `120 mm` glass with **strictly less continuity loss than one ordinary night of biological `N3` sleep**.
 
-![Figure 4 · Strict sequential Ship-of-Theseus Crane-to-Glass serialization](./figures/fig4-ship-of-theseus-cutover.svg)
+![Figure 4 · Strict sequential Ship-of-Theseus Crane-to-Glass serialization](./src/figures/fig4-ship-of-theseus-cutover.svg)
 
-![Figure 5 · AI-Accelerated Physics-Floor Timeline (2026–2050 vs. Legacy 2058)](./figures/fig5-physics-floor-timeline.svg)
+![Figure 5 · AI-Accelerated Physics-Floor Timeline (2026–2050 vs. Legacy 2058)](./src/figures/fig5-physics-floor-timeline.svg)
 
 ---
 
@@ -55,11 +55,11 @@ where **$T$** is the shared Species Template (compiled once and replicated optic
 
 ## Rebuilding the PDF & Verifying Integrity
 
-The 34-page PDF compiles reproducibly from [`manuscript.html`](./manuscript.html) using headless Chromium or Google Chrome (zero external TeX or network dependencies):
+The 34-page PDF compiles reproducibly from [`src/manuscript.html`](./src/manuscript.html) using headless Chromium or Google Chrome (zero external TeX or network dependencies):
 
 ```bash
-./scripts/build-pdf.sh
-sha256sum -c SHA256SUMS
+./src/build-pdf.sh
+sha256sum -c src/SHA256SUMS
 ```
 
 ---

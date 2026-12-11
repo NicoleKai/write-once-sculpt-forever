@@ -5,7 +5,7 @@ set -euo pipefail
 # Supports standard Chromium / Google Chrome as well as NixPak-sandboxed Chromium.
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-SRC_HTML="${REPO_DIR}/manuscript.html"
+SRC_HTML="${REPO_DIR}/src/manuscript.html"
 OUT_PDF="${1:-${REPO_DIR}/Write-Once-Sculpt-Forever-Extended-Edition.pdf}"
 
 BROWSER=""

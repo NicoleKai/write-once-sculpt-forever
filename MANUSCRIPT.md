@@ -3,7 +3,7 @@
 **Dec 11, 2026** · **Nikoru** · *Extended Mathematical Monograph (Defensive Prior-Art Preprint)*
 
 > 📄 **Print / Archival PDF (34 pages):** [`Write-Once-Sculpt-Forever-Extended-Edition.pdf`](./Write-Once-Sculpt-Forever-Extended-Edition.pdf)  
-> 🌐 **HTML5 + MathML Print Master:** [`manuscript.html`](./manuscript.html)  
+> 🌐 **HTML5 + MathML Print Master:** [`src/manuscript.html`](./src/manuscript.html)  
 > 🛡️ **Defensive Prior-Art Dedication (`35 U.S.C. § 102` / `EPC Art. 54`):** [`PRIOR_ART_DEDICATION.md`](./PRIOR_ART_DEDICATION.md)
 
 ---
@@ -54,7 +54,7 @@ Research and empirical manifold proofs establish **ten architectural refinements
 9. **Distill under Chebyshev $L_\infty$ minimax cones and squash with Babai voxel error feedback.** Rather than soft mean-squared distillation—which permits one cherished autobiographical memory to suffer erasure if average loss improves—consolidation projects new plates onto a polyhedral **Chebyshev $L_\infty$ KL cone** ($\max_{b \in \mathcal{B}_{\text{sacred}}} D_{\text{KL}} \le \tau_{\text{bio}}$), weights plate precision by **finite-amplitude Lyapunov damping**, and compensates finite-bit refractive-voxel rounding across planes via **Cholesky–Babai nearest-plane error feedback** ($3\times\text{–}5\times$ lower cumulative squash drift).
 10. **Define identity as five measurable invariants in $J$-space, ratify across time, and fork rather than revert.** Every commit must clear five quantitative gates: $J$-space Whitened Procrustes trajectory invariance, effective participation-ratio preservation ($d_{\text{eff}}$, preventing rank-1 persona caricature), sheet-resolved Hodge helicity invariance, Control Barrier Function (CBF) value invariance, and keyless double-blind 2AFC review by a sandboxed prior-plate fork.
 
-![Figure 1 · Architecture: 10 organs, closed-loop optical runtime, and minimax consolidation](./figures/fig1-architecture.svg)
+![Figure 1 · Architecture: 10 organs, closed-loop optical runtime, and minimax consolidation](./src/figures/fig1-architecture.svg)
 *Figure 1 · Architecture: 10 organs, closed-loop optical runtime, and minimax consolidation. Light computes the template $T$, unitary Procrustes differential $D$, and consolidated plates $P_1 \dots P_n$ passively in glass, while the modulator holds what is still being learned on Strang Pass 2. Only consolidation writes new glass, and only after all five $J$-space identity gates pass.*
 
 The legacy central estimate of `~2058` for a first full human emulation turns out to be **roughly two decades too conservative** once **AI-compressed mathematical/engineering velocity** and ***in-vivo* Ship-of-Theseus microrobotic substitution** replace pre-AI academic extrapolation over `2.8 ZB` post-mortem electron microscopy. Closing $\sim 25$ years of Riemannian manifold compilation, optical Hermite/Nanite LOD theory, zero-forgetting consolidation, and two-node human AIS shunt electrophysiology inside six months—while collapsing human cortical acquisition from `2.8 ZB` of dead voxels to **`3–6 TB` of live Template-$T$-conditioned functional telemetry** ($\sim 5 \times 10^8\times$ smaller, with zero dead-tissue dynamics guesswork)—leaves only three irreducible physical-world clocks on the critical path: post-CMOS MEMS wafer spins (2.5–4 yr), biological remodeling/histology across rodent-to-macaque cohorts (4–5.5 yr), and clinical regulatory tiers. That pulls the **first full human Ship-of-Theseus Crane-to-Glass migration to `~2036` (`2033–2040`, Breakthrough / terminal compassionate-use tier)** and **elective outpatient migration to `~2041` (`2037–2047`)**, while empirically harvesting the human Species Template $T$ that accelerates cryopreserved/post-fixation compilation (Eq. 30) from `2058` into the **`~2046` (`2039–2058`)** window.
@@ -358,7 +358,7 @@ $$
 k^*(h_\ell) = \underset{k \in \{3,2,1,0\}}{\arg\min}\Big(\gamma_\ell^{\text{Lyap}}\|q_k(z_\ell)\|_2^2 + \lambda_{\text{mode}} M_k\Big), \qquad \|q_k(z_\ell)\|_2^2 \approx \delta_{\ell,k}^\top G_\ell(h_\ell)\,\delta_{\ell,k} \tag{18}
 $$
 
-![Figure 2 · Discretization staircasing vs. Cognitive Nanite optical mode streaming](./figures/fig2-cognitive-nanite-lod.svg)
+![Figure 2 · Discretization staircasing vs. Cognitive Nanite optical mode streaming](./src/figures/fig2-cognitive-nanite-lod.svg)
 *Figure 2 · Discretization staircasing vs. Cognitive Nanite optical mode streaming. Across 424.7M simultaneously replaced parameters, Equation (18) allocates $6.1\times$ more bandwidth to early integrative stages than late commits and $4.6\times$ higher fine Hermite bandwidth to deliberative vortices and $G^0$ creases while gliding across flat symbolic sheets in passive `LOD 3`.*
 
 **Table 8 · Updated Data and Operator Plate Footprint ($1.2 \times 10^6\text{ mm}^3$ Human Brain, $1.5 \times 10^{14}$ Synapses)**
@@ -419,7 +419,7 @@ $$
 \mathcal{L}_{\text{meta}} = \underset{\text{1. Micro-Turbulence Viscosity}}{\alpha\big\|\nabla_G(\nabla \times \omega_\ell)\big\|_G^2} + \underset{\text{2. Sheet-Scaled Meso-Loop Target}}{\lambda\big(\|\nabla \times \omega_\ell\|_{\text{meso}} - R^*(S, \ell)\big)^2} - \underset{\text{3. Arnold–Beltrami Helicity Reward}}{\gamma\big\langle -\nabla_G V(h_\ell),\; \nabla \times \omega_\ell \big\rangle_G} \tag{22}
 $$
 
-![Figure 3 · Variational Helicity meso-circulation](./figures/fig3-variational-helicity.svg)
+![Figure 3 · Variational Helicity meso-circulation](./src/figures/fig3-variational-helicity.svg)
 *Figure 3 · Variational Helicity meso-circulation. Planar self-doubt loops ($\Delta V = 0$) evaluate to $\mathcal{H} = 0$ and are damped out, whereas productive introspection traces a 3D Beltrami corkscrew ($\mathcal{H} > 0$) rotating across competing sheets while ascending $-\nabla_G V$.*
 
 ---
@@ -606,7 +606,7 @@ Across all 321 human cortical spiny cells (verified to $\le 5.7 \times 10^{-5}\t
 
 Running $1.6 \times 10^{10}$ individual spiking surrogates forever on CMOS demands $16\text{–}160\text{ EFLOPS/s}$, $1\text{–}100\text{ PB}$ active RAM, and $10^{12}\text{–}10^{13}$ plasticity writes/s ($10^7\text{–}10^8$ writes/synapse over $30\text{ yr}$, exceeding memristive endurance). Crucially, however, **manifold serialization to glass must wait until 100% of 1:1 neural replacement is complete**: compiling partial subgraphs while neighboring regions remain wetware would require brittle continuous-chart $\leftrightarrow$ biological-spike boundary codecs, blind downstream Jacobians $J_{\ell \to L}$ across unmigrated tissue, and slice multi-region thalamocortical holonomy loops ($\omega_{\text{curl}}$). Completing 100% neural replacement onto the clinic CMOS Migration Crane first turns the entire mind into a **100% differentiable whole-brain digital oracle**, serialized offline onto $120\text{ mm}$ glass and verified in real-time shadow lockstep before atomic single-timestep handover:
 
-![Figure 4 · Strict sequential Ship-of-Theseus Crane-to-Glass serialization](./figures/fig4-ship-of-theseus-cutover.svg)
+![Figure 4 · Strict sequential Ship-of-Theseus Crane-to-Glass serialization](./src/figures/fig4-ship-of-theseus-cutover.svg)
 *Figure 4 · Strict sequential Ship-of-Theseus Crane-to-Glass serialization. Stage I completes 100% 1:1 spike-to-spike neural replacement onto the clinic CMOS Crane first; Stage II serializes the complete, differentiable whole-brain graph onto 1–2 $120\text{ mm}$ glass platters offline; Stage III verifies lockstep shadow parity before a single-timestep atomic handover into the onboard exobody stack.*
 
 $$
@@ -670,7 +670,7 @@ The legacy `~2058` central estimate stacked two pre-AI assumptions in series: (1
 | **Animal biological wall-clocks (`rodent → macaque`)** | 10–15 yr sequential academic vivarium cohorts | **~4.0–5.5 yr overlapping (2028–2033)** — rodent AIS servo $\to$ rodent Crane-to-Glass $\to$ macaque Theseus | **14 d AIS $\text{Ca}_{\text{V}}1$ plasticity; $\ge 90\text{ d}$ `G4` histology** |
 | **Human clinical tiers (`Breakthrough` vs. `Elective`)** | Single undifferentiated horizon (~2058, 32 yr out) | **`~2036` (`2033–2040`) Breakthrough / Terminal IDE; `~2041` (`2037–2047`) Elective Outpatient PMA** | 100%-fatal terminal baseline vs. multi-yr healthy PMA |
 
-![Figure 5 · AI-Accelerated Physics-Floor Timeline (2026–2050 vs. Legacy 2058)](./figures/fig5-physics-floor-timeline.svg)
+![Figure 5 · AI-Accelerated Physics-Floor Timeline (2026–2050 vs. Legacy 2058)](./src/figures/fig5-physics-floor-timeline.svg)
 *Figure 5 · AI-Accelerated Physics-Floor Timeline (`2026–2050` vs. Legacy `2058`). Closing ~25 years of manifold/optical/AIS-servo mathematics in 6 months and collapsing whole-human acquisition from $2.8\text{ ZB}$ dead EM voxels to $3\text{–}6\text{ TB}$ of live Ship-of-Theseus telemetry shifts first human Crane-to-Glass migration forward by ~22 years—which in turn harvests Human Species Template $T$ from living migrations to bootstrap cryopreserved revival (Eq. 30).*
 
 ---
