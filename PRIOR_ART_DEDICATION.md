@@ -1,15 +1,15 @@
 # Defensive Prior-Art Publication & Anti-Patent Disclosure Statement
 
-**Title:** *Write Once, Sculpt Forever: A Riemannian-Optical Architecture for Uploaded Biogenic Intelligence (Extended Edition)*  
+**Title:** *Write Once, Sculpt Forever: A Riemannian-Optical Architecture for Uploaded Biogenic Intelligence (Extended Edition, `v2.0.5`)*  
 **Author:** Nikoru  
-**Public Disclosure Date:** December 11, 2026  
+**Public Disclosure Date:** December 11, 2026 (`v2.0.5` empirical calibration revision December 16, 2026)  
 **Jurisdictional Statutory Basis:** 35 U.S.C. § 102(a)(1) (United States / AIA); European Patent Convention (EPC) Article 54(2); Japanese Patent Act Article 29(1)(i)–(iii); Patent Cooperation Treaty (PCT) Rule 33.1 & WIPO Minimum Documentation Standards.
 
 ---
 
 ## 1. Statement of Purpose and Irrevocable Prior-Art Dedication
 
-This repository and its accompanying 37-page mathematical monograph (`Write-Once-Sculpt-Forever-Extended-Edition.pdf`, `src/manuscript.html`, and `MANUSCRIPT.md`) are published as an **enabling defensive technical disclosure** for the express purpose of establishing permanent, publicly accessible prior art worldwide as of **December 11, 2026**.
+This repository and its accompanying mathematical monograph (`Write-Once-Sculpt-Forever-Extended-Edition.pdf`, `src/manuscript.html`, and `MANUSCRIPT.md`) are published as an **enabling defensive technical disclosure** for the express purpose of establishing permanent, publicly accessible prior art worldwide as of **December 11, 2026** (with `v2.0.5` multi-seed diffusion, 500-draw pooled-permutation seam, and 3-way simplicial Hodge null calibrations appended **December 16, 2026**).
 
 No corporation, institution, government, or individual should ever be permitted to patent the mathematical, optical, neurophysiological, or microrobotic bridges out of biological mortality and hold sentient beings hostage inside perishable biological or volatile digital substrates. Accordingly, every system, apparatus, optical compilation method, manifold representation, variational training/consolidation objective, identity-verification invariant, and *in-vivo* neural-substitution protocol disclosed herein—together with all obvious modifications, parameter ranges, substrate substitutions, and routine engineering equivalents—is hereby placed irrevocably into the public technical record to bar any subsequent patent claim for lack of novelty or lack of inventive step / non-obviousness.
 

@@ -7,7 +7,7 @@
   <text x="34" y="47" font-size="8.4" fill="#c53030" font-weight="600">Discrete Grid Snap (0.35&#x03C3;):</text>
   <text x="34" y="60" font-size="8.0" fill="#525a65">0th Pos R&#x00B2;=+0.990 | 1st Tan R&#x00B2;=&#x2212;60.7 | 2nd Curv R&#x00B2;=&#x2212;5.8&#x00D7;10&#x2077;</text>
   <text x="140" y="171" font-size="8.6" fill="#154c99" font-weight="600">Smooth Nanite Hermite (LOD 3..0):</text>
-  <text x="140" y="185" font-size="8.2" fill="#2b5797">C<tspan baseline-shift="super" font-size="74%">&#x221E;</tspan> tangents everywhere; beats Q2 at 16&#x00D7; fewer bits (Q1 at 28&#x00D7;)</text>
+  <text x="134" y="185" font-size="8.0" fill="#2b5797">C<tspan baseline-shift="super" font-size="74%">&#x221E;</tspan> smooth in x; beats Full-Q2 6L NLL at 16&#x00D7; fewer bits (Q1 at 28&#x00D7;)</text>
 
   <rect x="416" y="8" width="392" height="190" rx="8" fill="#ffffff" stroke="#dfe3e8"/>
   <text x="430" y="28" font-size="10" font-weight="700" fill="#17191c">Cognitive Nanite Progressive Optical Apertures (6L Compounded)</text>
